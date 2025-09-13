@@ -9,5 +9,10 @@ Using [Dan's example](https://discord.com/channels/322472776562638860/1415258397
 * [TBD] fixed 16-64 color palette - maybe [ENDESGA32](https://lospec.com/palette-list/endesga-32)?
 
 # Music
+A simple example of 2-bar loop with https://github.com/ionclaudiuvandamme/JuceOPLVSTi (modified to work with the latest JUCE and with VST3)
+
+https://github.com/user-attachments/assets/688f1e84-97d4-4850-a504-ac4a491cf350
+
+
 
 # Sound
