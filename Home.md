@@ -1,6 +1,6 @@
 # Graphical Assets
 
-Using [Dan's example](https://discord.com/channels/322472776562638860/1415258397657530460/1415324321408352287) as a template:
+Using [Dan's example](https://discord.com/channels/322472776562638860/1415258397657530460/1415324321408352287) as an inspiration:
 
 <img width="704" height="104" alt="dcextra24x8" src="https://github.com/user-attachments/assets/ac80d0ac-4ede-4ec1-827e-98271a780d38" />
 
