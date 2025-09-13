@@ -1,6 +1,6 @@
 # Graphical Assets
 
-Jimbly smells
+Slippers smells
 
 # Music
 
